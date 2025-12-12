@@ -1,0 +1,8 @@
+{
+  "name": "SyncWatch Party",
+  "description": "A real-time watch party application with synchronized video playback, video chat, and draggable peer feeds.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
